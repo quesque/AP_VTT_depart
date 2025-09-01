@@ -1,0 +1,325 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\sever\\Dropbox\\cours20252026\\MALRAUX\\AP\\VisiTTracking\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B9445E2D-B0C5-4570-BFAA-D1994D2AD4E9}|VisiTTracking\\VisiTTracking.csproj|c:\\users\\sever\\dropbox\\cours20252026\\malraux\\ap\\visittracking\\visittracking\\passerelle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9445E2D-B0C5-4570-BFAA-D1994D2AD4E9}|VisiTTracking\\VisiTTracking.csproj|solutionrelative:visittracking\\passerelle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2920CB2E-5230-4F2C-BA67-5678A82E76FC}|VTTwf\\VTTwf.csproj|c:\\users\\sever\\dropbox\\cours20252026\\malraux\\ap\\visittracking\\vttwf\\frm_voirmedecin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2920CB2E-5230-4F2C-BA67-5678A82E76FC}|VTTwf\\VTTwf.csproj|solutionrelative:vttwf\\frm_voirmedecin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2920CB2E-5230-4F2C-BA67-5678A82E76FC}|VTTwf\\VTTwf.csproj|C:\\Users\\sever\\Dropbox\\cours20252026\\MALRAUX\\AP\\VisiTTracking\\vttwf\\frm_voirmedecin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2920CB2E-5230-4F2C-BA67-5678A82E76FC}|VTTwf\\VTTwf.csproj|solutionrelative:vttwf\\frm_voirmedecin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2920CB2E-5230-4F2C-BA67-5678A82E76FC}|VTTwf\\VTTwf.csproj|c:\\users\\sever\\dropbox\\cours20252026\\malraux\\ap\\visittracking\\vttwf\\frm_accueil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2920CB2E-5230-4F2C-BA67-5678A82E76FC}|VTTwf\\VTTwf.csproj|solutionrelative:vttwf\\frm_accueil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2920CB2E-5230-4F2C-BA67-5678A82E76FC}|VTTwf\\VTTwf.csproj|C:\\Users\\sever\\Dropbox\\cours20252026\\MALRAUX\\AP\\VisiTTracking\\vttwf\\frm_accueil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2920CB2E-5230-4F2C-BA67-5678A82E76FC}|VTTwf\\VTTwf.csproj|solutionrelative:vttwf\\frm_accueil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2920CB2E-5230-4F2C-BA67-5678A82E76FC}|VTTwf\\VTTwf.csproj|c:\\users\\sever\\dropbox\\cours20252026\\malraux\\ap\\visittracking\\vttwf\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2920CB2E-5230-4F2C-BA67-5678A82E76FC}|VTTwf\\VTTwf.csproj|solutionrelative:vttwf\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9445E2D-B0C5-4570-BFAA-D1994D2AD4E9}|VisiTTracking\\VisiTTracking.csproj|c:\\users\\sever\\dropbox\\cours20252026\\malraux\\ap\\visittracking\\visittracking\\personne.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9445E2D-B0C5-4570-BFAA-D1994D2AD4E9}|VisiTTracking\\VisiTTracking.csproj|solutionrelative:visittracking\\personne.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9445E2D-B0C5-4570-BFAA-D1994D2AD4E9}|VisiTTracking\\VisiTTracking.csproj|c:\\users\\sever\\dropbox\\cours20252026\\malraux\\ap\\visittracking\\visittracking\\visiteur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9445E2D-B0C5-4570-BFAA-D1994D2AD4E9}|VisiTTracking\\VisiTTracking.csproj|solutionrelative:visittracking\\visiteur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9445E2D-B0C5-4570-BFAA-D1994D2AD4E9}|VisiTTracking\\VisiTTracking.csproj|c:\\users\\sever\\dropbox\\cours20252026\\malraux\\ap\\visittracking\\visittracking\\visite.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9445E2D-B0C5-4570-BFAA-D1994D2AD4E9}|VisiTTracking\\VisiTTracking.csproj|solutionrelative:visittracking\\visite.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2920CB2E-5230-4F2C-BA67-5678A82E76FC}|VTTwf\\VTTwf.csproj|c:\\users\\sever\\dropbox\\cours20252026\\malraux\\ap\\visittracking\\vttwf\\frm_voirvisite.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2920CB2E-5230-4F2C-BA67-5678A82E76FC}|VTTwf\\VTTwf.csproj|solutionrelative:vttwf\\frm_voirvisite.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2920CB2E-5230-4F2C-BA67-5678A82E76FC}|VTTwf\\VTTwf.csproj|c:\\users\\sever\\dropbox\\cours20252026\\malraux\\ap\\visittracking\\vttwf\\frm_voirvisiteur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2920CB2E-5230-4F2C-BA67-5678A82E76FC}|VTTwf\\VTTwf.csproj|solutionrelative:vttwf\\frm_voirvisiteur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2920CB2E-5230-4F2C-BA67-5678A82E76FC}|VTTwf\\VTTwf.csproj|c:\\users\\sever\\dropbox\\cours20252026\\malraux\\ap\\visittracking\\vttwf\\frm_supprimervisiteur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2920CB2E-5230-4F2C-BA67-5678A82E76FC}|VTTwf\\VTTwf.csproj|solutionrelative:vttwf\\frm_supprimervisiteur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2920CB2E-5230-4F2C-BA67-5678A82E76FC}|VTTwf\\VTTwf.csproj|c:\\users\\sever\\dropbox\\cours20252026\\malraux\\ap\\visittracking\\vttwf\\frm_supprimermedecin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2920CB2E-5230-4F2C-BA67-5678A82E76FC}|VTTwf\\VTTwf.csproj|solutionrelative:vttwf\\frm_supprimermedecin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2920CB2E-5230-4F2C-BA67-5678A82E76FC}|VTTwf\\VTTwf.csproj|c:\\users\\sever\\dropbox\\cours20252026\\malraux\\ap\\visittracking\\vttwf\\frm_modifiervisiteur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2920CB2E-5230-4F2C-BA67-5678A82E76FC}|VTTwf\\VTTwf.csproj|solutionrelative:vttwf\\frm_modifiervisiteur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2920CB2E-5230-4F2C-BA67-5678A82E76FC}|VTTwf\\VTTwf.csproj|c:\\users\\sever\\dropbox\\cours20252026\\malraux\\ap\\visittracking\\vttwf\\frm_modifiermedecin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2920CB2E-5230-4F2C-BA67-5678A82E76FC}|VTTwf\\VTTwf.csproj|solutionrelative:vttwf\\frm_modifiermedecin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2920CB2E-5230-4F2C-BA67-5678A82E76FC}|VTTwf\\VTTwf.csproj|c:\\users\\sever\\dropbox\\cours20252026\\malraux\\ap\\visittracking\\vttwf\\frm_creervisiteur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2920CB2E-5230-4F2C-BA67-5678A82E76FC}|VTTwf\\VTTwf.csproj|solutionrelative:vttwf\\frm_creervisiteur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2920CB2E-5230-4F2C-BA67-5678A82E76FC}|VTTwf\\VTTwf.csproj|c:\\users\\sever\\dropbox\\cours20252026\\malraux\\ap\\visittracking\\vttwf\\frm_creervisite.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2920CB2E-5230-4F2C-BA67-5678A82E76FC}|VTTwf\\VTTwf.csproj|solutionrelative:vttwf\\frm_creervisite.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2920CB2E-5230-4F2C-BA67-5678A82E76FC}|VTTwf\\VTTwf.csproj|c:\\users\\sever\\dropbox\\cours20252026\\malraux\\ap\\visittracking\\vttwf\\frm_creermedecin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2920CB2E-5230-4F2C-BA67-5678A82E76FC}|VTTwf\\VTTwf.csproj|solutionrelative:vttwf\\frm_creermedecin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9445E2D-B0C5-4570-BFAA-D1994D2AD4E9}|VisiTTracking\\VisiTTracking.csproj|c:\\users\\sever\\dropbox\\cours20252026\\malraux\\ap\\visittracking\\visittracking\\medecin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9445E2D-B0C5-4570-BFAA-D1994D2AD4E9}|VisiTTracking\\VisiTTracking.csproj|solutionrelative:visittracking\\medecin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frm_voirMedecin.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\sever\\Dropbox\\cours20252026\\MALRAUX\\AP\\VisiTTracking\\VTTwf\\frm_voirMedecin.cs",
+              "RelativeDocumentMoniker": "VTTwf\\frm_voirMedecin.cs",
+              "ToolTip": "C:\\Users\\sever\\Dropbox\\cours20252026\\MALRAUX\\AP\\VisiTTracking\\VTTwf\\frm_voirMedecin.cs [Design]",
+              "RelativeToolTip": "VTTwf\\frm_voirMedecin.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T12:26:47.096Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Personne.cs",
+              "DocumentMoniker": "C:\\Users\\sever\\Dropbox\\cours20252026\\MALRAUX\\AP\\VisiTTracking\\VisiTTracking\\Personne.cs",
+              "RelativeDocumentMoniker": "VisiTTracking\\Personne.cs",
+              "ToolTip": "C:\\Users\\sever\\Dropbox\\cours20252026\\MALRAUX\\AP\\VisiTTracking\\VisiTTracking\\Personne.cs",
+              "RelativeToolTip": "VisiTTracking\\Personne.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T17:05:48.69Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Visite.cs",
+              "DocumentMoniker": "C:\\Users\\sever\\Dropbox\\cours20252026\\MALRAUX\\AP\\VisiTTracking\\VisiTTracking\\Visite.cs",
+              "RelativeDocumentMoniker": "VisiTTracking\\Visite.cs",
+              "ToolTip": "C:\\Users\\sever\\Dropbox\\cours20252026\\MALRAUX\\AP\\VisiTTracking\\VisiTTracking\\Visite.cs",
+              "RelativeToolTip": "VisiTTracking\\Visite.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T19:36:29.347Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Passerelle.cs",
+              "DocumentMoniker": "C:\\Users\\sever\\Dropbox\\cours20252026\\MALRAUX\\AP\\VisiTTracking\\VisiTTracking\\Passerelle.cs",
+              "RelativeDocumentMoniker": "VisiTTracking\\Passerelle.cs",
+              "ToolTip": "C:\\Users\\sever\\Dropbox\\cours20252026\\MALRAUX\\AP\\VisiTTracking\\VisiTTracking\\Passerelle.cs",
+              "RelativeToolTip": "VisiTTracking\\Passerelle.cs",
+              "ViewState": "AgIAALEAAAAAAAAAAAAawLwAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T19:36:02.674Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\sever\\Dropbox\\cours20252026\\MALRAUX\\AP\\VisiTTracking\\VTTwf\\Program.cs",
+              "RelativeDocumentMoniker": "VTTwf\\Program.cs",
+              "ToolTip": "C:\\Users\\sever\\Dropbox\\cours20252026\\MALRAUX\\AP\\VisiTTracking\\VTTwf\\Program.cs",
+              "RelativeToolTip": "VTTwf\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T19:42:53.968Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "frm_accueil.cs [Conception]",
+              "DocumentMoniker": "C:\\Users\\sever\\Dropbox\\cours20252026\\MALRAUX\\AP\\VisiTTracking\\VTTwf\\frm_accueil.cs",
+              "RelativeDocumentMoniker": "VTTwf\\frm_accueil.cs",
+              "ToolTip": "C:\\Users\\sever\\Dropbox\\cours20252026\\MALRAUX\\AP\\VisiTTracking\\VTTwf\\frm_accueil.cs [Conception]",
+              "RelativeToolTip": "VTTwf\\frm_accueil.cs [Conception]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T19:41:16.36Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frm_voirMedecin.cs",
+              "DocumentMoniker": "C:\\Users\\sever\\Dropbox\\cours20252026\\MALRAUX\\AP\\VisiTTracking\\VTTwf\\frm_voirMedecin.cs",
+              "RelativeDocumentMoniker": "VTTwf\\frm_voirMedecin.cs",
+              "ToolTip": "C:\\Users\\sever\\Dropbox\\cours20252026\\MALRAUX\\AP\\VisiTTracking\\VTTwf\\frm_voirMedecin.cs",
+              "RelativeToolTip": "VTTwf\\frm_voirMedecin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T19:52:08.254Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "frm_supprimerMedecin.cs",
+              "DocumentMoniker": "C:\\Users\\sever\\Dropbox\\cours20252026\\MALRAUX\\AP\\VisiTTracking\\VTTwf\\frm_supprimerMedecin.cs",
+              "RelativeDocumentMoniker": "VTTwf\\frm_supprimerMedecin.cs",
+              "ToolTip": "C:\\Users\\sever\\Dropbox\\cours20252026\\MALRAUX\\AP\\VisiTTracking\\VTTwf\\frm_supprimerMedecin.cs",
+              "RelativeToolTip": "VTTwf\\frm_supprimerMedecin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T19:51:54.835Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "frm_accueil.cs",
+              "DocumentMoniker": "C:\\Users\\sever\\Dropbox\\cours20252026\\MALRAUX\\AP\\VisiTTracking\\VTTwf\\frm_accueil.cs",
+              "RelativeDocumentMoniker": "VTTwf\\frm_accueil.cs",
+              "ToolTip": "C:\\Users\\sever\\Dropbox\\cours20252026\\MALRAUX\\AP\\VisiTTracking\\VTTwf\\frm_accueil.cs",
+              "RelativeToolTip": "VTTwf\\frm_accueil.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T19:53:01.748Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "frm_supprimerVisiteur.cs",
+              "DocumentMoniker": "C:\\Users\\sever\\Dropbox\\cours20252026\\MALRAUX\\AP\\VisiTTracking\\VTTwf\\frm_supprimerVisiteur.cs",
+              "RelativeDocumentMoniker": "VTTwf\\frm_supprimerVisiteur.cs",
+              "ToolTip": "C:\\Users\\sever\\Dropbox\\cours20252026\\MALRAUX\\AP\\VisiTTracking\\VTTwf\\frm_supprimerVisiteur.cs",
+              "RelativeToolTip": "VTTwf\\frm_supprimerVisiteur.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T19:52:02.894Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "frm_voirVisite.cs",
+              "DocumentMoniker": "C:\\Users\\sever\\Dropbox\\cours20252026\\MALRAUX\\AP\\VisiTTracking\\VTTwf\\frm_voirVisite.cs",
+              "RelativeDocumentMoniker": "VTTwf\\frm_voirVisite.cs",
+              "ToolTip": "C:\\Users\\sever\\Dropbox\\cours20252026\\MALRAUX\\AP\\VisiTTracking\\VTTwf\\frm_voirVisite.cs",
+              "RelativeToolTip": "VTTwf\\frm_voirVisite.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T19:52:15.539Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "frm_voirVisiteur.cs",
+              "DocumentMoniker": "C:\\Users\\sever\\Dropbox\\cours20252026\\MALRAUX\\AP\\VisiTTracking\\VTTwf\\frm_voirVisiteur.cs",
+              "RelativeDocumentMoniker": "VTTwf\\frm_voirVisiteur.cs",
+              "ToolTip": "C:\\Users\\sever\\Dropbox\\cours20252026\\MALRAUX\\AP\\VisiTTracking\\VTTwf\\frm_voirVisiteur.cs",
+              "RelativeToolTip": "VTTwf\\frm_voirVisiteur.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T19:52:21.659Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Visiteur.cs",
+              "DocumentMoniker": "C:\\Users\\sever\\Dropbox\\cours20252026\\MALRAUX\\AP\\VisiTTracking\\VisiTTracking\\Visiteur.cs",
+              "RelativeDocumentMoniker": "VisiTTracking\\Visiteur.cs",
+              "ToolTip": "C:\\Users\\sever\\Dropbox\\cours20252026\\MALRAUX\\AP\\VisiTTracking\\VisiTTracking\\Visiteur.cs",
+              "RelativeToolTip": "VisiTTracking\\Visiteur.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T19:36:13.818Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "frm_modifierVisiteur.cs",
+              "DocumentMoniker": "C:\\Users\\sever\\Dropbox\\cours20252026\\MALRAUX\\AP\\VisiTTracking\\VTTwf\\frm_modifierVisiteur.cs",
+              "RelativeDocumentMoniker": "VTTwf\\frm_modifierVisiteur.cs",
+              "ToolTip": "C:\\Users\\sever\\Dropbox\\cours20252026\\MALRAUX\\AP\\VisiTTracking\\VTTwf\\frm_modifierVisiteur.cs",
+              "RelativeToolTip": "VTTwf\\frm_modifierVisiteur.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T19:51:40.368Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "frm_modifierMedecin.cs",
+              "DocumentMoniker": "C:\\Users\\sever\\Dropbox\\cours20252026\\MALRAUX\\AP\\VisiTTracking\\VTTwf\\frm_modifierMedecin.cs",
+              "RelativeDocumentMoniker": "VTTwf\\frm_modifierMedecin.cs",
+              "ToolTip": "C:\\Users\\sever\\Dropbox\\cours20252026\\MALRAUX\\AP\\VisiTTracking\\VTTwf\\frm_modifierMedecin.cs",
+              "RelativeToolTip": "VTTwf\\frm_modifierMedecin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T19:51:31.608Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "frm_creerVisiteur.cs",
+              "DocumentMoniker": "C:\\Users\\sever\\Dropbox\\cours20252026\\MALRAUX\\AP\\VisiTTracking\\VTTwf\\frm_creerVisiteur.cs",
+              "RelativeDocumentMoniker": "VTTwf\\frm_creerVisiteur.cs",
+              "ToolTip": "C:\\Users\\sever\\Dropbox\\cours20252026\\MALRAUX\\AP\\VisiTTracking\\VTTwf\\frm_creerVisiteur.cs",
+              "RelativeToolTip": "VTTwf\\frm_creerVisiteur.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T19:51:25.703Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "frm_creerVisite.cs",
+              "DocumentMoniker": "C:\\Users\\sever\\Dropbox\\cours20252026\\MALRAUX\\AP\\VisiTTracking\\VTTwf\\frm_creerVisite.cs",
+              "RelativeDocumentMoniker": "VTTwf\\frm_creerVisite.cs",
+              "ToolTip": "C:\\Users\\sever\\Dropbox\\cours20252026\\MALRAUX\\AP\\VisiTTracking\\VTTwf\\frm_creerVisite.cs",
+              "RelativeToolTip": "VTTwf\\frm_creerVisite.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T19:51:12.546Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "frm_creerMedecin.cs",
+              "DocumentMoniker": "C:\\Users\\sever\\Dropbox\\cours20252026\\MALRAUX\\AP\\VisiTTracking\\VTTwf\\frm_creerMedecin.cs",
+              "RelativeDocumentMoniker": "VTTwf\\frm_creerMedecin.cs",
+              "ToolTip": "C:\\Users\\sever\\Dropbox\\cours20252026\\MALRAUX\\AP\\VisiTTracking\\VTTwf\\frm_creerMedecin.cs",
+              "RelativeToolTip": "VTTwf\\frm_creerMedecin.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAhwDEAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T19:43:52.214Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Medecin.cs",
+              "DocumentMoniker": "C:\\Users\\sever\\Dropbox\\cours20252026\\MALRAUX\\AP\\VisiTTracking\\VisiTTracking\\Medecin.cs",
+              "RelativeDocumentMoniker": "VisiTTracking\\Medecin.cs",
+              "ToolTip": "C:\\Users\\sever\\Dropbox\\cours20252026\\MALRAUX\\AP\\VisiTTracking\\VisiTTracking\\Medecin.cs",
+              "RelativeToolTip": "VisiTTracking\\Medecin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T19:34:41.299Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
